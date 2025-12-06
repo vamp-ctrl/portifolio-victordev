@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Port<span>fólio</span> Pes<span>soal</span></a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#conhecimentos">Conhecimentos</a></li>
+                    <li><a href="#trabalhos">Trabalhos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Desenvolvedor & Designer</h1>
+            <p>Sou um desenvolvedor apaixonado por criar soluções digitais que combinam funcionalidade, estética e experiência do usuário.</p>
+            <a href="#trabalhos" class="btn">Ver Trabalhos</a>
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <div class="sobre-content">
+                <div class="sobre-img">
+                    <img src="Perfil.jpg" alt="Foto pessoal">
+                </div>
+                <div class="sobre-texto">
+                    <p>Olá! Meu nome é <span class="destaque">Victor Augusto</span>, sou desenvolvedor full-stack com aplicações web modernas e responsivas.</p>
+                    <p>Minha jornada na tecnologia começa ainda no Ensino Médio, onde estou me formando com um Curso Técnico em Informática. Desde então, tenho trabalhado com diversas tecnologias e frameworks para criar soluções inovadoras para clientes de diversos setores.</p>
+                    <p>Meu foco está em desenvolver aplicações que não apenas funcionam perfeitamente, mas também oferecem uma experiência de usuário excepcional. Acredito que a tecnologia deve ser acessível, intuitiva e resolver problemas reais.</p>
+                    <p>Quando não estou programando, gosto de estudar novas tecnologias, contribuir para projetos open source e explorar a natureza.</p>
+                    <a href="#contato" class="btn btn-terra">Entre em Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="conhecimentos" id="conhecimentos">
+        <div class="container">
+            <h2>Conhecimentos</h2>
+            <div class="conhecimentos-cards">
+                <div class="card">
+                    <i class="fas fa-code"></i>
+                    <h3>Frontend</h3>
+                    <p>Desenvolvimento de interfaces modernas, responsivas e acessíveis utilizando as melhores práticas do mercado.</p>
+                    <div class="habilidades">
+                        <div class="habilidade">
+                            <span>HTML5 & CSS3</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="habilidade">
+                            <span>JavaScript</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="habilidade">
+                            <span>React</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <i class="fas fa-server"></i>
+                    <h3>Backend</h3>
+                    <p>Criação de APIs robustas, arquitetura de banco de dados e lógica de servidor para aplicações escaláveis.</p>
+                    <div class="habilidades">
+                        <div class="habilidade">
+                            <span>Node.js</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="habilidade">
+                            <span>Python</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="habilidade">
+                            <span>MySQl</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Design de interfaces focadas na experiência do usuário, prototipagem e design systems.</p>
+                    <div class="habilidades">
+                        <div class="habilidade">
+                            <span>Figma</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="habilidade">
+                            <span>Adobe XD</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="habilidade">
+                            <span>Design Responsivo</span>
+                            <div class="barra">
+                                <div class="progresso" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trabalhos" id="trabalhos">
+        <div class="container">
+            <h2>Trabalhos Desenvolvidos</h2>
+            <div class="trabalhos-grid">
+                <div class="projeto">
+                    <div class="projeto-img">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80" alt="Projeto E-commerce">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Plataforma de cursos gratuitos</h3>
+                        <p>Plataforma de cursos gratuitos, todos presentes no youtube, conexão com API externa do Youtube.</p>
+                        <div class="projeto-links">
+                            <a href="https://vamp-ctrl.github.io/CursosTech/" class="btn">Acessar site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <div class="projeto-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1715&q=80" alt="Portifólio Uber's">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Portifólio Uber's</h3>
+                        <p>Produção aplicação para portifólio de uber's, focada mais em design moderno e responsivo.</p>
+                        <div class="projeto-links">
+                            <a href="https://Plataforma de cursos gratuitos" class="btn">Acessar site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <div class="projeto-img">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" alt="App de Receitas">
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Site de Receitas</h3>
+                        <p>Site criado na disciplina de Fabrica de software onde aplicamos todos nossos conhecimentos.</p>
+                        <div class="projeto-links">
+                            <a href="https://flavorfest.dev.vilhena.ifro.edu.br/
+" class="btn">Acessar site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Portfólio</h3>
+                    <p>Desenvolvendo soluções digitais com temor e expertise técnica. Vamos transformar suas ideias em realidade!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 10px;"><a href="#inicio" style="color: var(--bege); text-decoration: none;">Início</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#sobre" style="color: var(--bege); text-decoration: none;">Sobre Mim</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#conhecimentos" style="color: var(--bege); text-decoration: none;">Conhecimentos</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#trabalhos" style="color: var(--bege); text-decoration: none;">Trabalhos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Entre em Contato</h3>
+                    <p><i class="fas fa-envelope" style="margin-right: 10px;"></i> victorampdev@gmail.com</p>
+                    <p><i class="fas fa-phone" style="margin-right: 10px;"></i> (69) 9 9361-8962</p>
+                    <p><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Vilhena, RO</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Portfólio Pessoal. Desenvolvido por Victor Augusto</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
